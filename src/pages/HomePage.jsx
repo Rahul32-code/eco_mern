@@ -1,4 +1,5 @@
-import CategoryItem from "../components/categoryItem";
+import CategoryItem from "../components/CategoryList";
+Cate
 
 const categories = [
   { href: "/jeans", name: "Jeans", imageUrl: "/jeans.jpg" },
